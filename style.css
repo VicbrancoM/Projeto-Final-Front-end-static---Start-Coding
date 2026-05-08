@@ -1,0 +1,25 @@
+* { box-sizing: border-box; margin: 0; padding: 0; font-family: Arial, sans-serif; }
+body { background-color: #f4f4f9; padding: 20px; display: flex; justify-content: center; }
+.container { background: white; padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); width: 100%; max-width: 500px; }
+h1, h2 { color: #333; margin-bottom: 1rem; }
+.form-group { margin-bottom: 1rem; }
+input { width: 100%; padding: 10px; margin-top: 5px; border: 1px solid #ddd; border-radius: 4px; }
+button { background: #007bff; color: white; border: none; padding: 10px 15px; border-radius: 4px; cursor: pointer; width: 100%; }
+button.delete { background: #dc3545; margin-top: 5px; }
+ul { list-style: none; margin-top: 1rem; }
+li { background: #fff; border: 1px solid #eee; padding: 10px; margin-bottom: 5px; display: flex; justify-content: space-between; align-items: center; }
+.concluida { text-decoration: line-through; color: gray; }
+nav { margin-bottom: 20px; }
+a { text-decoration: none; color: #007bff; font-size: 0.9rem; }
+.concluida span {
+    text-decoration: line-through;
+    color: #888;
+}
+
+/* Estilo para o botão de check */
+.btn-check {
+    background: #28a745;
+    margin-right: 5px;
+    width: auto;
+    padding: 5px 10px;
+}
